@@ -1,0 +1,10 @@
+export const ROLES = { ADMIN: 'admin', DOCENTE: 'docente', ESTUDIANTE: 'estudiante' }
+export const ESTADOS_LABORATORIO = ['disponible', 'mantenimiento']
+export const ESTADOS_EQUIPO = ['operativo', 'dañado', 'en reparación']
+export const TIPOS_EQUIPO = ['Computador', 'Laptop', 'Switch', 'Router', 'Proyector', 'Otro']
+export const TIPOS_BLOQUEO = ['clase fija', 'mantenimiento', 'feriado']
+export const ESTADO_RESERVA = { PENDIENTE: 'Pendiente', APROBADA: 'Aprobada', RECHAZADA: 'Rechazada', CANCELADA: 'Cancelada', FINALIZADA: 'Finalizada' }
+export const TIPO_RESERVA = { LABORATORIO: 'laboratorio', EQUIPO: 'equipo' }
+export const PRIORIDADES = ['baja', 'media', 'alta']
+export const ESTADOS_INCIDENCIA = ['abierta', 'en proceso', 'resuelta']
+export const TIPOS_NOTIFICACION = ['solicitud', 'reserva', 'incidencia', 'general']
