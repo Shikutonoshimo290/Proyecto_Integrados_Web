@@ -3,5 +3,15 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" }
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dexie": "^4.4.7",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  }
 }
