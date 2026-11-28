@@ -61,5 +61,16 @@ El [modelo entidad-relación](docs/modelo-er.md) describe las ocho tablas. `src/
 | Luis | Laboratorios, equipos, horarios, bloqueos, calendario e incidencias |
 | Mateo | Reservas, validaciones, historial y prototipo |
 
-## Prototipo
-Enlace al prototipo: (pendiente, lo agrega Mateo)
+## Prototipo navegable en Figma
+
+Puedes revisar el flujo interactivo completo (roles `Admin`, `Docente` y `Estudiante`, gestión de reservas, historial y calendario semanal) aquí:
+
+- [Ver prototipo navegable en Figma](https://www.figma.com/design/lB51EF3XnzVHxN4vyYgBzj/Proyecto_Integrados_Web---Reservas?node-id=0-1&t=OVQFpnOGeRkBT4aV-1)
+
+### Pantallas incluidas
+- **Login:** acceso estándar y acceso rápido por rol (`Admin`, `Docente`, `Estudiante`).
+- **Panel Admin — Reservas:** filtros por estado y acciones de aprobación o rechazo.
+- **Docente — Solicitar laboratorio:** formulario de solicitud y aviso de validación por posible cruce de horario.
+- **Estudiante — Reservar equipo:** selección de laboratorio, fecha y horario con disponibilidad y cupos por tipo de equipo.
+- **Mis Reservas:** historial de solicitudes con estados por color y opción de cancelar.
+- **Calendario Semanal:** vista semanal de reservas aprobadas y pendientes con acceso a nueva reserva.
