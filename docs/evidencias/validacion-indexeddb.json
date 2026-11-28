@@ -1,0 +1,27 @@
+{
+  "usuarios": [
+    {
+      "nombre": "Administrador",
+      "correo": "admin@lab.edu",
+      "passwordHash": "$2a$10$zGbEbzRXeXnebfSOyOdrCeqXbyRcXQ2vAxCXOt1ooO.r2eKSiV0GK"
+    },
+    {
+      "nombre": "Docente Prueba",
+      "correo": "docente@lab.edu",
+      "passwordHash": "$2a$10$cNGmXGy3ZiIvaXgvC9im9uhJZoUraYNZVQcLLONJ7XCU.K5c/lPi."
+    },
+    {
+      "nombre": "Estudiante Prueba",
+      "correo": "estudiante@lab.edu",
+      "passwordHash": "$2a$10$v00Wwg3MGHFBTp8AzJoEgeAD75Mur/NGNtLRi7BbOfjcxXtx4vMMm"
+    },
+    {
+      "nombre": "Estudiante Dos",
+      "correo": "estudiante2@lab.edu",
+      "passwordHash": "$2a$10$DpxlpCRFjx3ZS4i.MKZmvuh9XszhJJ8sdGbvh/QSgo7s0SYCl0aUi"
+    }
+  ],
+  "laboratorios": 3,
+  "equipos": 12,
+  "horarios": 60
+}
