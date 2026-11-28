@@ -6,7 +6,7 @@ Se eligió la Opción B con IndexedDB mediante Dexie. No requiere servidor ni AP
 ## 2. Proceso de desarrollo (mi parte)
 Mi parte fue la base del proyecto: configuración de Vue, Vite y Tailwind; modelo entidad-relación y esquema Dexie; datos semilla; autenticación con hash y rutas protegidas por rol; layouts diferenciados por rol; CRUD de usuarios; servicio y bandeja de notificaciones; reportes y dashboard del administrador; README.
 
-Organicé el trabajo desde los cimientos hacia las pantallas: primero dejé instaladas las dependencias y configurado Vite; después preparé el modelo, la base local y los datos de prueba; luego conecté el inicio de sesión, la sesión y las rutas por rol; finalmente completé usuarios, notificaciones, reportes y documentación. El problema más claro fue cuidar que las rutas dinámicas de los módulos compartieran bien el layout y que el proyecto siguiera compilando conforme se iban agregando vistas. También apareció una advertencia de Vite porque el login está incluido en el glob de vistas y, además, se importa directamente; no impide compilar, pero conviene limpiar esa duplicación.
+Organicé el trabajo desde los cimientos hacia las pantallas: primero dejé instaladas las dependencias y configurado Vite; después preparé el modelo, la base local y los datos de prueba; luego conecté el inicio de sesión, la sesión y las rutas por rol; finalmente completé usuarios, notificaciones, reportes y documentación. El reto más claro fue mantener coherente la navegación por rol mientras se iban sumando vistas de los otros módulos. También corregí la carga duplicada del login que generaba una advertencia de Vite. Al cierre, recorrí en el navegador los accesos, el guard, usuarios y notificaciones, y confirmé los datos semilla en IndexedDB.
 
 ## 3. Distribución del trabajo (mis issues)
 No se encontró un tablero ni issues existentes en GitHub al iniciar esta carpeta de trabajo. Por eso no puedo atribuirles fechas de cierre verificadas; las fechas de la tabla quedan señaladas como pendientes hasta que se creen o actualicen los issues.
@@ -25,7 +25,7 @@ No se encontró un tablero ni issues existentes en GitHub al iniciar esta carpet
 | README | Renato | Pendiente de registrar en GitHub |
 
 ## 4. Declaración de uso de IA
-Usé Codex (asistente de IA) para escribir el código de mi parte a partir de los pasos y requisitos que preparé, y para redactar documentación. Mi aporte fue definir el alcance, indicar cómo debía organizarse el proyecto y pedir que cada parte quedara en commits separados. Debo revisar el código y probar los flujos en el navegador antes de presentar el trabajo; las capturas y el tablero todavía son tareas de cierre que debo verificar.
+Usé Codex (asistente de IA) como apoyo para implementar el código y redactar documentación a partir de los requisitos que definí. Yo indiqué el alcance, la organización del proyecto y la secuencia de trabajo, y revisé los flujos principales en el navegador y los datos guardados. La IA aceleró la escritura, pero la responsabilidad de entender, comprobar y poder explicar el resultado sigue siendo mía. Las capturas funcionales están guardadas en `docs/evidencias`; falta completar en GitHub la gestión del tablero y de los issues.
 
 Puedo explicar y modificar en vivo cualquier archivo de mi parte.
 
