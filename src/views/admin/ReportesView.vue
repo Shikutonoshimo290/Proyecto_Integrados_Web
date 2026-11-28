@@ -1,6 +1,7 @@
-<template>
-  <div class="bg-white p-6 rounded-xl shadow">
-    <h2 class="text-xl font-bold">Reportes</h2>
-    <p class="text-slate-500">En construcción (responsable: Renato)</p>
-  </div>
-</template>
+<script setup>
+import { ref,onMounted } from 'vue'
+import { reporteService } from '../../services/reporteService'
+const ocupacion=ref([]),equipos=ref([])
+onMounted(async()=>{[ocupacion.value,equipos.value]=await Promise.all([reporteService.ocupacionPorLaboratorio(),reporteService.equiposConMasIncidencias()])})
+</script>
+<template><section class="space-y-4"><h2 class="text-xl font-bold">Reportes</h2><div class="bg-white p-4 rounded-xl shadow space-y-3"><h3 class="font-semibold">Ocupación por laboratorio</h3><p v-if="!ocupacion.some(i=>i.reservas>0)" class="text-slate-500">Aún no hay reservas confirmadas</p><div v-for="item in ocupacion" :key="item.laboratorioId" class="space-y-1"><div class="flex justify-between text-sm"><span>{{item.nombre}}</span><span>{{item.reservas}} reservas · {{item.porcentaje}}%</span></div><div class="bg-blue-100 rounded h-3"><div class="bg-blue-600 h-3 rounded" :style="{width:item.porcentaje+'%'}"></div></div></div></div><div class="bg-white p-4 rounded-xl shadow overflow-x-auto"><h3 class="font-semibold mb-3">Equipos con más incidencias</h3><p v-if="!equipos.length" class="text-slate-500">Aún no hay incidencias reportadas</p><table v-else class="w-full text-sm text-left"><thead class="border-b text-slate-500"><tr><th class="py-2">Código</th><th>Laboratorio</th><th>Cantidad</th></tr></thead><tbody><tr v-for="e in equipos" :key="e.equipoId" class="border-b"><td class="py-2">{{e.codigo}}</td><td>{{e.laboratorio}}</td><td>{{e.incidencias}}</td></tr></tbody></table></div></section></template>
