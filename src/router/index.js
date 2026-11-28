@@ -2,7 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import { useAuth, RUTA_INICIO } from '../composables/useAuth'
 import LoginView from '../views/LoginView.vue'
 import PanelLayout from '../layouts/PanelLayout.vue'
-const vistas=import.meta.glob('../views/**/*.vue')
+const vistas=import.meta.glob('../views/{admin,docente,estudiante,shared}/**/*.vue')
 const vista=(nombre)=>vistas[`../views/${nombre}.vue`]
 const panel=(rol,hijos)=>({path:`/${rol}`,component:PanelLayout,props:{rol},meta:{rol},children:hijos})
 const router=createRouter({history:createWebHistory(import.meta.env.BASE_URL),routes:[
@@ -14,3 +14,4 @@ const router=createRouter({history:createWebHistory(import.meta.env.BASE_URL),ro
 ]})
 router.beforeEach((to)=>{const {usuario}=useAuth();const rolRequerido=to.matched.find(r=>r.meta.rol)?.meta.rol;if(rolRequerido){if(!usuario.value)return '/login';if(usuario.value.rol!==rolRequerido)return RUTA_INICIO[usuario.value.rol]}if(to.path==='/login'&&usuario.value)return RUTA_INICIO[usuario.value.rol]})
 export default router
+
