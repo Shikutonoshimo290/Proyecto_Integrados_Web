@@ -61,3 +61,4 @@ export async function restablecerDatos() {
   sessionStorage.clear()
   window.location.href = '/login'
 }
+

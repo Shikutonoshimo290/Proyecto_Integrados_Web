@@ -39,3 +39,4 @@ export const usuarioService = {
     return db.usuarios.delete(id)
   },
 }
+
