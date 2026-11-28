@@ -1,7 +1,7 @@
 import bcrypt from 'bcryptjs'
 import { db } from '../db/database'
 
-const hash = (clave) => bcrypt.hashSync(clave, 10).replace(/^\$2b\$/, '$2a$')
+const hash = (clave) => bcrypt.hashSync(clave, 10).replace(/^\$2b\$/, () => '$2a$')
 const ROLES_GESTIONABLES = ['docente', 'estudiante']
 
 function validar({ nombre, correo, rol }) {

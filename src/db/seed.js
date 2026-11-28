@@ -3,7 +3,7 @@ import bcrypt from 'bcryptjs'
 import { db } from './database'
 import { ROLES } from '../utils/constantes'
 
-const hash = (clave) => bcrypt.hashSync(clave, 10).replace(/^\$2b\$/, '$2a$')
+const hash = (clave) => bcrypt.hashSync(clave, 10).replace(/^\$2b\$/, () => '$2a$')
 
 async function sembrarUsuarios() {
   if ((await db.usuarios.count()) > 0) return
