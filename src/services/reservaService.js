@@ -121,20 +121,28 @@ export const reservaService = {
       return { valida: true, motivo: '' }
     }
 
-    const eqId = Number(equipoId)
-    let totalEquipos = 1
-    if (db.equipos) {
-      const equipo = await db.equipos.get(eqId)
-      if (equipo && typeof equipo.cantidadTotal === 'number') {
-        totalEquipos = equipo.cantidadTotal
+    const hayReservaLabCompleto = cruces.some((r) => !r.equipoId)
+    if (hayReservaLabCompleto) {
+      return {
+        valida: false,
+        motivo: 'El laboratorio completo está reservado en ese horario.',
       }
     }
 
-    const ocupados = cruces.filter((r) => Number(r.equipoId) === eqId).length
-    if (ocupados >= totalEquipos) {
+    const eqId = Number(equipoId)
+    const equipo = await db.equipos.get(eqId)
+    if (!equipo || equipo.estado !== 'operativo') {
       return {
         valida: false,
-        motivo: 'No hay cupos disponibles para este equipo en el horario elegido.',
+        motivo: 'El equipo seleccionado no está operativo.',
+      }
+    }
+
+    const equipoOcupado = cruces.some((r) => Number(r.equipoId) === eqId)
+    if (equipoOcupado) {
+      return {
+        valida: false,
+        motivo: 'Este equipo ya está reservado en el horario elegido.',
       }
     }
 
