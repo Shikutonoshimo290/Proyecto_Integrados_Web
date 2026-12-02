@@ -31,9 +31,11 @@ Para volver a empezar, usa el botón "Restablecer datos de prueba" de la pantall
 ### Administrador
 Consulta el resumen del sistema, gestiona usuarios y revisa reportes.
 También puede acceder a laboratorios, equipos, horarios, reservas, incidencias y notificaciones.
+
 ### Docente
 Consulta su panel y puede solicitar laboratorios para clases o prácticas.
 Tiene accesos a sus reservas, el calendario, incidencias y notificaciones.
+
 ### Estudiante
 Consulta su panel y puede reservar equipos de laboratorio.
 Tiene accesos a sus reservas, el calendario, incidencias y notificaciones.
@@ -59,12 +61,10 @@ El [modelo entidad-relación](docs/modelo-er.md) describe las ocho tablas. `src/
 |---|---|
 | Renato | Base, autenticación, usuarios, notificaciones y reportes |
 | Luis | Laboratorios, equipos, horarios, bloqueos, calendario e incidencias |
-| Mateo | Reservas, validaciones, historial y prototipo |
+| Michael | Reservas, validaciones, historial y prototipo |
 
 ## Prototipo navegable en Figma
-
 Puedes revisar el flujo interactivo completo (roles `Admin`, `Docente` y `Estudiante`, gestión de reservas, historial y calendario semanal) aquí:
-
 - [Ver prototipo navegable en Figma](https://www.figma.com/design/lB51EF3XnzVHxN4vyYgBzj/Proyecto_Integrados_Web---Reservas?node-id=0-1&t=OVQFpnOGeRkBT4aV-1)
 
 ### Pantallas incluidas
