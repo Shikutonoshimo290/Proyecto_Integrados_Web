@@ -29,11 +29,11 @@ El tablero y los issues los registré al final, cuando estas partes ya estaban d
 Pendientes al registrar el tablero: informe, video, integración y pruebas cruzadas, y revisión responsive.
 
 ## 4. Declaración de uso de IA
-- **Codex:** esta IA me ayudo a resolver algo interno para resolver errores técnicos, por ejemplo con los hashes `$2a$10$`, que no sabía cómo hacer.
+- **Codex:** esta IA me ayudó a resolver errores técnicos, por ejemplo con los hashes `$2a$10$`, que no sabía cómo hacer.
 - **Gemini y NotebookLM:** los usé para consultar qué herramientas eran más fáciles (base de datos y framework), resolver errores y dudas, y tener claro qué hacer.
 
 ## 5. Retrospectiva individual
 - **Qué hice:** Armé el repositorio, repartí roles y partes, preparé carpetas y archivos para mis compañeros y les indiqué qué les tocaba.
 - **Qué me costó:** Entender cómo activar las notificaciones, otros detalles del programa y el uso del tablero.
 - **Qué aprendí:** A partir de los errores aprendí cómo están armadas las partes, cómo funcionan, para qué se necesitan y por qué las usé.
-- **Qué haría distinto:** Repartiría mejor el trabajo desde el inicio. Mateo se incorporó casi al final y eso obligó a reorganizar la parte de Luis y otros detalles del proyecto.
+- **Qué haría distinto:** Repartiría mejor el trabajo desde el inicio. Michael se incorporó casi al final y eso obligó a reorganizar la parte de Luis y otros detalles del proyecto.
