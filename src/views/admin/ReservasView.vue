@@ -58,8 +58,18 @@ async function aprobar(id) {
 async function rechazar(id) {
   error.value = ''
   mensaje.value = ''
+
+  const motivoRechazo = window.prompt('Escribe el motivo del rechazo:')
+  if (motivoRechazo === null) return
+
+  const motivoLimpio = motivoRechazo.trim()
+  if (!motivoLimpio) {
+    error.value = 'Debes escribir un motivo para rechazar la reserva.'
+    return
+  }
+
   try {
-    await reservaService.rechazarReserva(id)
+    await reservaService.rechazarReserva(id, motivoLimpio)
     mensaje.value = 'Reserva rechazada.'
     await cargar()
   } catch (err) {
@@ -121,7 +131,12 @@ async function rechazar(id) {
           </td>
           <td class="whitespace-nowrap">{{ r.fecha }}</td>
           <td class="whitespace-nowrap">{{ r.horaInicio }} - {{ r.horaFin }}</td>
-          <td class="max-w-xs truncate">{{ r.motivo || '-' }}</td>
+          <td class="max-w-xs truncate">
+            <div>{{ r.motivo || '-' }}</div>
+            <div v-if="r.motivoRechazo" class="text-xs text-red-600">
+              Motivo rechazo: {{ r.motivoRechazo }}
+            </div>
+          </td>
           <td>
             <span :class="COLOR_ESTADO[r.estado]">{{ r.estado }}</span>
           </td>
